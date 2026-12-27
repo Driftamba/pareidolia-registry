@@ -12,6 +12,18 @@ Public provenance and catalog registry for the limited digital photography serie
 
 Net proceeds support **humanitarian aid and volunteers in Kharkiv, Ukraine**.
 
+## About the Work & Story
+
+What you see is real and completely unscripted: **two accidental stains on a countertop** — incidental food residue of unknown origin — caught in a moment of **optical pareidolia**.
+
+- **Born out of nowhere:** The project started spontaneously as an honest experiment to see what a chance everyday visual metamorphosis can grow into — along the way, even introducing the word *pareidolia* itself. Some viewers see it with serious curiosity, others with humor; both reactions are part of the work.
+- **Documented capture (`0% AI`):** Photographed directly in camera using mixed ambient light and grazing illumination from a **Nitecore EDC23** flashlight (15–60 lm), with non-generative RAW development only. The shooting process showing the flashlight lighting is documented separately.
+- **Preserved physical origin:** The countertop fragment is currently **sealed and protected from moisture, air, and mechanical damage**. If the editions and certificates are sold, the **original countertop will be preserved** intact as the physical source artifact.
+
+## Purpose & Humanitarian Allocation
+
+Net proceeds are directed toward **humanitarian aid in Kharkiv, Ukraine**. A shortlist of organizations **already proven in practice** — supporting active units and children — is maintained outside this repo; whichever vetted organization is actively operating at the moment each sale settles will have its receiving account linked on the platform.
+
 ## Multi-Platform Catalog & Release Plan
 
 This repository serves as the **single public index** for the strictly limited run of **7 numbered digital editions (`01/07–07/07`)**:

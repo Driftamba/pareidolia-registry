@@ -4,8 +4,9 @@
   "public_sale_editions": 5,
   "reserved_editions": 2,
   "release_plan": "5 of 7 numbered editions are planned for gradual public sale across different platforms as listings go live; 2 editions are held in reserve and may be released publicly at a later date. Specific reserve edition numbers are not pre-assigned in this public table.",
-  "capture_notes": "Genuine in-camera optical pareidolia capture under mixed ambient light with Nitecore EDC23 grazing fill (15-60 lm); non-generative RAW development only (0% generative AI).",
-  "purpose": "Net proceeds support humanitarian aid and volunteers in Kharkiv, Ukraine.",
+  "capture_notes": "Genuine in-camera optical pareidolia capture of two accidental countertop stains (incidental food residue of unknown origin) under mixed ambient light with Nitecore EDC23 grazing fill (15-60 lm); non-generative RAW development only (0% generative AI). Shooting process with flashlight illumination is documented separately.",
+  "physical_origin": "The countertop fragment is currently sealed against moisture, air, and mechanical damage. If the certificates/editions are sold, the original countertop will be preserved as the physical origin artifact.",
+  "purpose": "Net proceeds support vetted humanitarian aid organizations in Kharkiv, Ukraine proven in practice supporting active units and children; the active organization's receiving account is linked at the time of sale.",
   "delivery_boundary": "Master files (DNG/TIF/PSD/RAW) and private buyer Certificates of Authenticity (CoA) are delivered outside Git. This registry tracks public catalog status and live marketplace links only.",
   "editions": [
     {
