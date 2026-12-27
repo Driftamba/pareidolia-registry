@@ -1,0 +1,9 @@
+# Optional read-only static preview for coa/registry.html
+services:
+  registry-preview:
+    image: nginx:alpine
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8088:80"
+    volumes:
+      - ../coa:/usr/share/nginx/html:ro

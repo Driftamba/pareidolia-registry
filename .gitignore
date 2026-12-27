@@ -1,0 +1,46 @@
+# Secrets and local environment files
+.env
+*.env
+*.key
+*.pem
+*.crt
+*.p12
+
+# Logs, backups, and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS and IDE junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Master photography files & RAW binaries (delivered outside Git)
+*.dng
+*.DNG
+*.tif
+*.TIF
+*.tiff
+*.TIFF
+*.psd
+*.PSD
+*.raw
+*.RAW
+*.cr2
+*.CR2
+*.cr3
+*.CR3
+*.nef
+*.NEF
+*.arw
+*.ARW
+
+# Checksums and private certificates (never published to Git)
+checksums.sha256
+*.sha256
+*.pdf
