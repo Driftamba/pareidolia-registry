@@ -14,9 +14,9 @@ Net proceeds support **humanitarian aid and volunteers in Kharkiv, Ukraine**.
 
 ## About the Work
 
-What appears here was neither staged, drawn, nor generated. On **December 9, 2026**, under shifting ambient light and a low grazing beam, two ordinary marks on an everyday countertop suddenly resolved into a figure — a quiet, unscripted moment of **optical pareidolia**.
+What appears here was neither staged, drawn, nor generated. On **December 9, 2026**, under mixed ambient light and a grazing flashlight beam, two ordinary marks on a countertop resolved into an unexpected figure — a genuine moment of **optical pareidolia**.
 
-The exact nature of the traces matters less than what the eye chooses to see: some encounter a fleeting classical silhouette, others a curious accident, others simply a wry smile. That ambiguity is left intact.
+The project started without a plan, simply to see what a chance discovery like this can turn into — and whether it can grow beyond a passing curiosity into tangible support for those who need it.
 
 - **Date of capture:** December 9, 2026
 - **Capture & proof (`0% AI`):** Recorded directly in camera with a **Nitecore EDC23** grazing light (15–60 lm) and non-generative RAW development only. Documentation of the lighting setup is preserved separately.
