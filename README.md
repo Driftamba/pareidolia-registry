@@ -4,6 +4,10 @@ Public provenance and catalog registry for the limited digital photography serie
 
 > **0% Generative AI.** Every frame originates from a genuine in-camera optical pareidolia capture under mixed ambient light with Nitecore EDC23 grazing fill (15–60 lm), followed by non-generative RAW development only.
 
+![Accidental Odalisque — Optical Pareidolia (0% AI) low-resolution watermarked preview](coa/preview.jpg)
+
+<sub>Low-resolution watermarked preview (960×720, metadata stripped). Master files and personal Certificates of Authenticity are delivered privately outside Git.</sub>
+
 ## Purpose
 
 Net proceeds support **humanitarian aid and volunteers in Kharkiv, Ukraine**.
@@ -53,6 +57,7 @@ Unannounced or pending platforms are intentionally omitted until accepted and li
 ├── registry/
 │   └── editions.json             # Machine-readable catalog (01/07–07/07)
 ├── coa/
+│   ├── preview.jpg               # Watermarked low-res preview (no metadata)
 │   └── registry.html             # Standalone static HTML catalog (no external JS)
 └── infra/
     └── compose.example.yml       # Optional static preview via nginx:alpine
