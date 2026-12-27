@@ -17,6 +17,8 @@
       --ok-text: #137333;
       --pending-bg: #eef0f4;
       --pending-text: #4b5563;
+      --res-bg: #fef3c7;
+      --res-text: #92400e;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -30,6 +32,8 @@
         --ok-text: #6ee7b7;
         --pending-bg: #232833;
         --pending-text: #9ca3af;
+        --res-bg: #3b2f10;
+        --res-text: #fcd34d;
       }
     }
     * { box-sizing: border-box; }
@@ -42,21 +46,17 @@
       line-height: 1.5;
     }
     main {
-      max-width: 900px;
+      max-width: 960px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 2rem;
     }
-    h1 {
-      margin: 0 0 0.5rem;
-      font-size: 1.6rem;
-    }
-    p {
-      margin: 0.5rem 0;
-      color: var(--muted);
-    }
+    h1 { margin: 0 0 0.5rem; font-size: 1.6rem; }
+    h2 { margin: 1.5rem 0 0.5rem; font-size: 1.1rem; }
+    p, li { margin: 0.4rem 0; color: var(--muted); }
+    ul { padding-left: 1.25rem; margin: 0.4rem 0 0; }
     .note {
       margin: 1.25rem 0;
       padding: 0.9rem 1rem;
@@ -66,9 +66,7 @@
       font-size: 0.95rem;
       color: var(--text);
     }
-    .preview {
-      margin: 1.25rem 0;
-    }
+    .preview { margin: 1.25rem 0; }
     .preview img {
       display: block;
       width: 100%;
@@ -84,16 +82,16 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      margin-top: 1.5rem;
-      font-size: 0.95rem;
+      margin-top: 1rem;
+      font-size: 0.93rem;
     }
     th, td {
-      padding: 0.75rem 0.65rem;
+      padding: 0.7rem 0.55rem;
       text-align: left;
       border-bottom: 1px solid var(--border);
     }
     th {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.04em;
       color: var(--muted);
@@ -102,41 +100,47 @@
       display: inline-block;
       padding: 0.15rem 0.55rem;
       border-radius: 999px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 600;
+      white-space: nowrap;
     }
     .badge-ok { background: var(--ok-bg); color: var(--ok-text); }
     .badge-pending { background: var(--pending-bg); color: var(--pending-text); }
+    .badge-res { background: var(--res-bg); color: var(--res-text); }
     a { color: var(--accent); text-decoration: none; font-weight: 500; }
     a:hover { text-decoration: underline; }
     footer {
       margin-top: 1.5rem;
       font-size: 0.85rem;
       color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 1rem;
     }
   </style>
 </head>
 <body>
   <main>
     <h1>Accidental Odalisque — Optical Pareidolia (0% AI)</h1>
-    <p>Public provenance &amp; status catalog for the 7-edition digital photography series (01/07–07/07).</p>
+    <p>Public provenance &amp; status catalog for the 7-edition digital photography series (01/07–07/07). Released anonymously.</p>
 
     <div class="note">
-      <strong>0% Generative AI:</strong> Genuine in-camera optical pareidolia capture under mixed ambient light with Nitecore EDC23 grazing fill (15–60 lm); non-generative RAW development only. Net proceeds support humanitarian aid and volunteers in Kharkiv, Ukraine.
+      <strong>0% Generative AI:</strong> Genuine in-camera optical pareidolia — zero AI generation, inpainting, upscaling, or composite manipulation. 100% of proceeds go directly to humanitarian aid and volunteers supporting Kharkiv, Ukraine.
     </div>
+
     <figure class="preview">
       <img src="preview.jpg" alt="Accidental Odalisque — Optical Pareidolia (0% AI) low-resolution watermarked preview" loading="lazy">
       <figcaption>Low-resolution watermarked preview (960×720, metadata stripped). Master files and private Certificates of Authenticity are delivered outside Git.</figcaption>
     </figure>
-    <p><strong>About the work:</strong> Captured on <strong>December 9, 2026</strong>. Neither staged, drawn, nor generated — two ordinary marks on a countertop resolving into an unexpected figure under mixed ambient light and a grazing Nitecore EDC23 beam (15–60 lm). Started without a plan, to see what a chance discovery can turn into and whether it can grow into tangible support for those who need it. Non-generative RAW development only (0% AI); the original DNG master is delivered privately with the CoA and never published. The physical countertop fragment is sealed against moisture, air, and wear, and will be preserved should the editions find their collectors. Released anonymously.</p>
-    <p><strong>Purpose:</strong> Net proceeds support vetted humanitarian aid organizations in Kharkiv, Ukraine supporting active units and children; the active receiving account is linked when each sale settles.</p>
-    <p><strong>Release plan:</strong> 5 of the 7 numbered editions are planned for gradual public sale across different platforms as listings go live. 2 editions are held in reserve and may be released publicly at a later date.</p>
 
+    <p><strong>About the work:</strong> Captured on <strong>December 9, 2026</strong>, under natural mixed ambient light (window daylight + grow-light fill) combined with low-output tangential grazing illumination (15–60 lm, Nitecore EDC23) across the tabletop plane. Non-generative RAW tonal development only (exposure/contrast adjustment). Started without a plan, to see what a chance discovery can turn into and whether it can grow into tangible support for those who need it. Once the initial 5 digital editions are claimed, the sealed physical tabletop fragment itself will be cut and framed as the original physical artifact.</p>
+
+    <h2>Edition Structure (7 Total)</h2>
     <table>
       <thead>
         <tr>
           <th>Edition</th>
           <th>CoA ID</th>
+          <th>Group</th>
           <th>Channel</th>
           <th>Status</th>
           <th>Price</th>
@@ -147,6 +151,7 @@
         <tr>
           <td><code>01/07</code></td>
           <td><code>CoA_01of07</code></td>
+          <td>Public Release</td>
           <td>Gumroad</td>
           <td><span class="badge badge-ok">Available</span></td>
           <td>EUR 250</td>
@@ -155,56 +160,70 @@
         <tr>
           <td><code>02/07</code></td>
           <td><code>CoA_02of07</code></td>
+          <td>Public Release</td>
           <td>TBD</td>
           <td><span class="badge badge-pending">Pending listing</span></td>
-          <td>TBD</td>
+          <td>EUR 250</td>
           <td>—</td>
         </tr>
         <tr>
           <td><code>03/07</code></td>
           <td><code>CoA_03of07</code></td>
+          <td>Public Release</td>
           <td>TBD</td>
           <td><span class="badge badge-pending">Pending listing</span></td>
-          <td>TBD</td>
+          <td>EUR 250</td>
           <td>—</td>
         </tr>
         <tr>
           <td><code>04/07</code></td>
           <td><code>CoA_04of07</code></td>
+          <td>Public Release</td>
           <td>TBD</td>
           <td><span class="badge badge-pending">Pending listing</span></td>
-          <td>TBD</td>
+          <td>EUR 250</td>
           <td>—</td>
         </tr>
         <tr>
           <td><code>05/07</code></td>
           <td><code>CoA_05of07</code></td>
+          <td>Public Release</td>
           <td>TBD</td>
           <td><span class="badge badge-pending">Pending listing</span></td>
-          <td>TBD</td>
+          <td>EUR 250</td>
           <td>—</td>
         </tr>
         <tr>
           <td><code>06/07</code></td>
           <td><code>CoA_06of07</code></td>
-          <td>TBD</td>
-          <td><span class="badge badge-pending">Pending listing</span></td>
-          <td>TBD</td>
+          <td>Future Reserve</td>
+          <td>Reserve</td>
+          <td><span class="badge badge-res">Held (future release)</span></td>
+          <td>—</td>
           <td>—</td>
         </tr>
         <tr>
           <td><code>07/07</code></td>
           <td><code>CoA_07of07</code></td>
-          <td>TBD</td>
-          <td><span class="badge badge-pending">Pending listing</span></td>
-          <td>TBD</td>
+          <td>Master Archive</td>
+          <td>Archive</td>
+          <td><span class="badge badge-pending">Permanently retained</span></td>
+          <td>—</td>
           <td>—</td>
         </tr>
       </tbody>
     </table>
 
+    <h2>What Is Included (Delivered Outside Git)</h2>
+    <ul>
+      <li>Uncropped master <code>.dng</code> file (showing the surrounding section of the actual tabletop)</li>
+      <li>16-bit <code>.tif</code> file</li>
+      <li>Numbered PDF Certificate of Authenticity (CoA)</li>
+      <li><code>sha256_registry.txt</code> for cryptographic integrity verification</li>
+    </ul>
+
     <footer>
-      <strong>How to acquire &amp; guarantees:</strong> Select an Available edition link above to purchase directly on the official platform. The series is strictly limited to 7 numbered editions (01/07–07/07; 5 public release, 2 reserved with possible later release), 0% generative AI, and delivered with its master file and personal Certificate of Authenticity (CoA) privately outside Git. Buyer data and master files are never stored here.
+      Master files, private certificates, hashes, and buyer personal data are never stored in Git. Only approved, live marketplace listings are added to this registry.
     </footer>
   </main>
 </body>

@@ -4,16 +4,23 @@
   "anonymous": true,
   "total_editions": 7,
   "public_sale_editions": 5,
-  "reserved_editions": 2,
-  "release_plan": "5 of 7 numbered editions are planned for gradual public sale across different platforms as listings go live; 2 editions are held in reserve and may be released publicly at a later date. Specific reserve edition numbers are not pre-assigned in this public table.",
-  "capture_notes": "Captured December 9, 2026: genuine in-camera optical pareidolia formed by two ordinary marks on an everyday countertop under mixed ambient light and grazing Nitecore EDC23 illumination (15-60 lm); non-generative RAW development only (0% generative AI). Lighting documentation is preserved separately; the original RAW/DNG master is delivered privately with the CoA and never published.",
-  "physical_origin": "The original countertop fragment is sealed against moisture, air, and wear. Should the editions find their collectors, the physical surface will be preserved as the work's source artifact.",
-  "purpose": "Net proceeds support vetted humanitarian aid organizations in Kharkiv, Ukraine proven in supporting active units and children; the active receiving account is linked at the time of each sale.",
-  "delivery_boundary": "Master files (DNG/TIF/PSD/RAW) and private buyer Certificates of Authenticity (CoA) are delivered outside Git. This registry tracks public catalog status and live marketplace links only.",
+  "future_reserve_editions": 1,
+  "master_archive_editions": 1,
+  "release_plan": "Public Release (01/07-05/07): 5 numbered digital editions at EUR 250 each, published gradually across different platforms as listings go live. Future Reserve (06/07): held back for release several years from now. Master Archive (07/07): permanently retained in the project archive.",
+  "capture_notes": "Captured December 9, 2026. Natural mixed ambient light (window daylight + grow-light fill) combined with low-output tangential grazing illumination (15-60 lm, Nitecore EDC23) across the tabletop plane. Non-generative RAW tonal development only (exposure/contrast adjustment); 0% AI generation, inpainting, upscaling, or composite manipulation.",
+  "physical_origin": "The uncropped master .dng shows the surrounding section of the actual tabletop where the figure naturally emerged. That area is currently sealed and protected from wear, moisture, and air; once the initial 5 digital editions are claimed, the physical tabletop fragment itself will be cut and framed as the original physical artifact.",
+  "purpose": "100% of proceeds go directly to humanitarian aid and volunteers supporting Kharkiv, Ukraine, through vetted organizations supporting active units and children.",
+  "package_includes": [
+    "Uncropped master .dng file",
+    "16-bit .tif master file",
+    "Numbered PDF Certificate of Authenticity (CoA)",
+    "sha256_registry.txt for cryptographic integrity verification (delivered privately, not stored in Git)"
+  ],
   "editions": [
     {
       "id": "01/07",
       "coa_id": "CoA_01of07",
+      "group": "Public Release",
       "channel": "Gumroad",
       "status": "Available",
       "price": "EUR 250",
@@ -22,48 +29,54 @@
     {
       "id": "02/07",
       "coa_id": "CoA_02of07",
+      "group": "Public Release",
       "channel": "TBD",
       "status": "Pending listing",
-      "price": null,
+      "price": "EUR 250",
       "url": null
     },
     {
       "id": "03/07",
       "coa_id": "CoA_03of07",
+      "group": "Public Release",
       "channel": "TBD",
       "status": "Pending listing",
-      "price": null,
+      "price": "EUR 250",
       "url": null
     },
     {
       "id": "04/07",
       "coa_id": "CoA_04of07",
+      "group": "Public Release",
       "channel": "TBD",
       "status": "Pending listing",
-      "price": null,
+      "price": "EUR 250",
       "url": null
     },
     {
       "id": "05/07",
       "coa_id": "CoA_05of07",
+      "group": "Public Release",
       "channel": "TBD",
       "status": "Pending listing",
-      "price": null,
+      "price": "EUR 250",
       "url": null
     },
     {
       "id": "06/07",
       "coa_id": "CoA_06of07",
-      "channel": "TBD",
-      "status": "Pending listing",
+      "group": "Future Reserve",
+      "channel": "Reserve",
+      "status": "Held (future release)",
       "price": null,
       "url": null
     },
     {
       "id": "07/07",
       "coa_id": "CoA_07of07",
-      "channel": "TBD",
-      "status": "Pending listing",
+      "group": "Master Archive",
+      "channel": "Archive",
+      "status": "Permanently retained",
       "price": null,
       "url": null
     }
