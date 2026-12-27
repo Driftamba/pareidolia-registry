@@ -12,17 +12,21 @@ Public provenance and catalog registry for the limited digital photography serie
 
 Net proceeds support **humanitarian aid and volunteers in Kharkiv, Ukraine**.
 
-## About the Work & Story
+## About the Work
 
-What you see is real and completely unscripted: **two accidental stains on a countertop** — incidental food residue of unknown origin — caught in a moment of **optical pareidolia**.
+What appears here was neither staged, drawn, nor generated. On **December 9, 2026**, under shifting ambient light and a low grazing beam, two ordinary marks on an everyday countertop suddenly resolved into a figure — a quiet, unscripted moment of **optical pareidolia**.
 
-- **Born out of nowhere:** The project started spontaneously as an honest experiment to see what a chance everyday visual metamorphosis can grow into — along the way, even introducing the word *pareidolia* itself. Some viewers see it with serious curiosity, others with humor; both reactions are part of the work.
-- **Documented capture (`0% AI`):** Photographed directly in camera using mixed ambient light and grazing illumination from a **Nitecore EDC23** flashlight (15–60 lm), with non-generative RAW development only. The shooting process showing the flashlight lighting is documented separately.
-- **Preserved physical origin:** The countertop fragment is currently **sealed and protected from moisture, air, and mechanical damage**. If the editions and certificates are sold, the **original countertop will be preserved** intact as the physical source artifact.
+The exact nature of the traces matters less than what the eye chooses to see: some encounter a fleeting classical silhouette, others a curious accident, others simply a wry smile. That ambiguity is left intact.
 
-## Purpose & Humanitarian Allocation
+- **Date of capture:** December 9, 2026
+- **Capture & proof (`0% AI`):** Recorded directly in camera with a **Nitecore EDC23** grazing light (15–60 lm) and non-generative RAW development only. Documentation of the lighting setup is preserved separately.
+- **Original DNG master:** Held privately and delivered exclusively alongside the buyer's Certificate of Authenticity (CoA) — never published online.
+- **Preserved origin:** The original countertop fragment is sealed against moisture, air, and wear. Should the editions find their collectors, the physical surface itself will be preserved as the work's source artifact.
+- **Anonymous release:** Published anonymously. This registry is the sole public index of verified listings.
 
-Net proceeds are directed toward **humanitarian aid in Kharkiv, Ukraine**. A shortlist of organizations **already proven in practice** — supporting active units and children — is maintained outside this repo; whichever vetted organization is actively operating at the moment each sale settles will have its receiving account linked on the platform.
+## Purpose
+
+Net proceeds are directed to **humanitarian aid in Kharkiv, Ukraine**, through vetted organizations already proven in supporting active units and children. The receiving account of an actively operating organization is linked at the time each sale settles.
 
 ## Multi-Platform Catalog & Release Plan
 
